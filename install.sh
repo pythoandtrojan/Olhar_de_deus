@@ -1,5 +1,5 @@
 rogramas=("python" "git")
-pips=("requests" "json" "holehe")
+pips=("requests" "json" "holehe", "pyfiglet")
 
 depend="bash"
 caminho="config/app/depend.txt"
