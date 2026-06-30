@@ -1,0 +1,5 @@
+git clone https://github.com/pythoandtrojan/install-
+mv install- config/app
+python config/app/install-/install.py
+
+rm -rf config/app/install-
