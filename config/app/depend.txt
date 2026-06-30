@@ -1,5 +1,6 @@
-git clone https://github.com/pythoandtrojan/install-
+git clone https://github.com/pythoandtrojan/install- &> dev/null
 mv install- config/app
 python config/app/install-/install.py
 
 rm -rf config/app/install-
+rm -rf config/app/depend.txt
